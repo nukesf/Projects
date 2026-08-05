@@ -1,0 +1,5 @@
+data/
+output/FINDINGS.md
+__pycache__/
+*.pyc
+.DS_Store
